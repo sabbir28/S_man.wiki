@@ -1,5 +1,3 @@
-# S_man
-
 The Request Sender Tool is a Python command-line utility that enables users to send HTTP requests to a server with different data types. It supports various request methods, including GET and POST, and allows users to specify custom headers, URL parameters, and content types.
 
 ## Usage
@@ -82,7 +80,7 @@ pip install requests argparse colorama
 
 ## License
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more information.
+This project is licensed under the MIT License. See the https://alor28.web.app/ file for more information.
 
 ---
 
